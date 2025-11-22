@@ -101,10 +101,6 @@ Analisis ini dapat membantu tim kredit untuk:
 ---
 
 ## 👤 Author
-**Hardy Gustino**  
-Data Analyst | Power BI & Python Enthusiast  
-📧 [hardygustino815@gmail.com]
-📊 [LinkedIn](https://www.linkedin.com/in/hardygustino/) • [GitHub](https://github.com/hardygustino)
 
 ---
 
